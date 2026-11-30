@@ -1,4 +1,4 @@
- <style>
+
   /* ============================================================
    CSS CUSTOM PROPERTIES & RESET
   ============================================================ */
@@ -1474,4 +1474,3 @@
 .post-nest-deep { background: var(--bg-3); }
 .reply-cancel-btn { font-size: 0.78rem; color: var(--text-2); background: none; border: none; cursor: pointer; padding: 0 4px; }
 .reply-cancel-btn:hover { color: var(--text-0); }
- </style>
